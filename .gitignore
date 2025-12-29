@@ -1,0 +1,19 @@
+# Python
+__pycache__/
+*.pyc
+
+# Virtual environment
+venv/
+bin/
+man/
+share/
+
+# Streamlit
+.streamlit/
+
+# Large model files
+*.pt
+
+# OS files
+.DS_Store
+Thumbs.db

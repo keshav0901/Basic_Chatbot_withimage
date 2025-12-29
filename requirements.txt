@@ -1,0 +1,12 @@
+streamlit
+langchain
+langchain-community
+faiss-cpu
+pypdf
+sentence-transformers
+ollama
+requests
+tqdm
+chromadb==0.4.24
+duckdb==0.10.1
+typing-extensions
